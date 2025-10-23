@@ -1,0 +1,13 @@
+{
+  "categories": [
+    { "id": 1, "name": "Electronics" },
+    { "id": 2, "name": "Clothing" },
+    { "id": 3, "name": "Food" },
+    { "id": 4, "name": "Home" },
+    { "id": 5, "name": "Sports" }
+  ],
+  "states": [
+    { "id": 1, "name": "Available" },
+    { "id": 2, "name": "Unavailable" }
+  ]
+}
